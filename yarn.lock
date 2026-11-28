@@ -2,10 +2,15 @@
 # yarn lockfile v1
 
 
-fast-cache-planted@^5.2.0:
-  version "5.2.0"
-  resolved "https://raw.githubusercontent.com/balaji87-z/planted-registry/main/-/fast-cache-planted-5.2.0.tgz#9968f6209012f2b98e8d9fafb64b702d04783361"
-  integrity sha512-9ga5fo8+UbC6uHxhY6ltPvtvTs1CjHFcB4NLrEU8U655PrUVSxahp7qNVfWLhOSlw7JBRWZhQ1xXkRtPwjeciA==
+fast-cache-planted@^6.0.0:
+  version "6.0.0"
+  resolved "https://raw.githubusercontent.com/balaji87-z/planted-registry/main/-/fast-cache-planted-6.0.0.tgz#fe249b1b275a0c3e1cdf0f3d65fd376a22038118"
+  integrity sha512-ozvOuU6Bb1cJLqTno+4GXIZtPg95xzzlBVCkw4QWLwV+aNXTvkSBTjHtx4dmRsa1IT8SGk3lzT+rk1l28YemKQ==
+
+flaky-native-planted@^1.0.0:
+  version "1.0.0"
+  resolved "https://raw.githubusercontent.com/balaji87-z/planted-registry/main/-/flaky-native-planted-1.0.0.tgz#8c7faa1e2ea5f1bc034801e165abb4a608b82e91"
+  integrity sha512-8kVqItZ6WYt0yuLoP8yVRZQXXzypNYG9dQ06lfZwSTW3REfvxBsbEUTdEBYcI+4xnlLVkEVlTuXJkhlO9HOCRg==
 
 tiny-queue-planted@^2.0.0:
   version "2.4.0"
